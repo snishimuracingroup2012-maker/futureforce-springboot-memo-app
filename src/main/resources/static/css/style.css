@@ -49,6 +49,12 @@ body {
   margin-bottom: 2rem;
 }
 
+.header-actions {
+	display:flex;
+	align-items: center;
+	gap:2rem;
+}
+
 .app-title {
   font-size: 2.25rem;
   font-weight: 700;
