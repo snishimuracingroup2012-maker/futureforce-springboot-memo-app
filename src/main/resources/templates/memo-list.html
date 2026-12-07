@@ -13,9 +13,14 @@
     <div class="container">
         <div class="header">
             <h1 class="app-title">メモ一覧</h1>
-            <a th:href="@{/memos/new}" class="btn btn-primary">
-                <i class="ri-add-circle-line"></i> 新規メモ
-            </a>
+			<div class="header-actions">
+	            <a th:href="@{/memos/new}" class="btn btn-primary">
+	                <i class="ri-add-circle-line"></i> 新規メモ
+	            </a>
+				<form th:action="@{/logout}" method="post">
+					<button type="submit" class="btn btn-primary">ログアウト</button>
+				</form>
+			</div>
         </div>
 
         <div class="notes-grid">
